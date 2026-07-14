@@ -1,0 +1,24 @@
+{
+  "logistic_regression": {
+    "best_params": {
+      "classifier__C": 10,
+      "classifier__solver": "liblinear"
+    },
+    "cv_roc_auc": 0.8453460853404394
+  },
+  "random_forest": {
+    "best_params": {
+      "classifier__max_depth": 5,
+      "classifier__n_estimators": 100
+    },
+    "cv_roc_auc": 0.8449237724714715
+  },
+  "xgboost": {
+    "best_params": {
+      "classifier__learning_rate": 0.1,
+      "classifier__max_depth": 3,
+      "classifier__n_estimators": 100
+    },
+    "cv_roc_auc": 0.8452296134154057
+  }
+}

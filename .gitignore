@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+venv/
+.env
+outputs/X_test.csv
+outputs/y_test.csv
+outputs/*.joblib
